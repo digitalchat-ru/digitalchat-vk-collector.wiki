@@ -101,7 +101,7 @@ ___
 
 ### vkCredentials
 
-• **vkCredentials**: `VkCredentials`
+• **vkCredentials**: [`VkCredentials`](../wiki/services#vkcredentials)
 
 #### Defined in
 

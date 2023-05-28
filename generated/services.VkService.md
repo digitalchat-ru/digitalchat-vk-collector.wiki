@@ -4,7 +4,7 @@
 
 ## Hierarchy
 
-- [`BaseService`](../wiki/services.BaseService)<`VkServiceEvents`\>
+- [`BaseService`](../wiki/services.BaseService)<[`VkServiceEvents`](../wiki/services#vkserviceevents)\>
 
   ↳ **`VkService`**
 
@@ -109,14 +109,14 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `U` | extends keyof `VkServiceEvents` |
+| `U` | extends keyof [`VkServiceEvents`](../wiki/services#vkserviceevents) |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `event` | `U` |
-| `listener` | `VkServiceEvents`[`U`] |
+| `listener` | [`VkServiceEvents`](../wiki/services#vkserviceevents)[`U`] |
 
 #### Returns
 
@@ -216,14 +216,14 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `U` | extends keyof `VkServiceEvents` |
+| `U` | extends keyof [`VkServiceEvents`](../wiki/services#vkserviceevents) |
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `event` | `U` |
-| `listener` | `VkServiceEvents`[`U`] |
+| `listener` | [`VkServiceEvents`](../wiki/services#vkserviceevents)[`U`] |
 
 #### Returns
 
