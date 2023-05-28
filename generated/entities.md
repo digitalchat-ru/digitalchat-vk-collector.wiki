@@ -2,54 +2,59 @@
 
 ## Table of contents
 
-### References
+### Interfaces
 
-- [AccountProfileInfo](../wiki/entities#accountprofileinfo)
-- [NewVkMessage](../wiki/entities#newvkmessage)
-- [NewVkMessageAttachment](../wiki/entities#newvkmessageattachment)
-- [ShortChatInfo](../wiki/entities#shortchatinfo)
-- [VkUser](../wiki/entities#vkuser)
+- [AccountProfileInfo](../wiki/entities.AccountProfileInfo)
+- [NewVkMessage](../wiki/entities.NewVkMessage)
+- [NewVkMessageAttachment](../wiki/entities.NewVkMessageAttachment)
+- [ShortChatInfo](../wiki/entities.ShortChatInfo)
+- [VkUser](../wiki/entities.VkUser)
+
+### Type Aliases
+
 - [WebhookData](../wiki/entities#webhookdata)
 - [WebhookPayload](../wiki/entities#webhookpayload)
 
-## References
-
-### AccountProfileInfo
-
-Re-exports [AccountProfileInfo](../wiki/entities.AccountProfileInfo.AccountProfileInfo)
-
-___
-
-### NewVkMessage
-
-Re-exports [NewVkMessage](../wiki/entities.NewVkMessage.NewVkMessage)
-
-___
-
-### NewVkMessageAttachment
-
-Re-exports [NewVkMessageAttachment](../wiki/entities.NewVkMessage.NewVkMessageAttachment)
-
-___
-
-### ShortChatInfo
-
-Re-exports [ShortChatInfo](../wiki/entities.ShortChatInfo.ShortChatInfo)
-
-___
-
-### VkUser
-
-Re-exports [VkUser](../wiki/entities.VkUser.VkUser)
-
-___
+## Type Aliases
 
 ### WebhookData
 
-Re-exports [WebhookData](../wiki/entities.WebhookData#webhookdata)
+Ƭ **WebhookData**<`T`\>: `Object`
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `T` | extends [`WebhookTypeEnum`](../wiki/enums.WebhookTypeEnum) = [`WebhookTypeEnum`](../wiki/enums.WebhookTypeEnum) |
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `payload` | [`WebhookPayload`](../wiki/entities#webhookpayload)[`T`] |
+| `type` | `T` |
+
+#### Defined in
+
+[src/entities/WebhookData.ts:17](https://github.com/digitalchat-ru/digitalchat-vk-collector/blob/ec08dc3/src/entities/WebhookData.ts#L17)
 
 ___
 
 ### WebhookPayload
 
-Re-exports [WebhookPayload](../wiki/entities.WebhookData#webhookpayload)
+Ƭ **WebhookPayload**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `new_message` | { `chat`: [`ShortChatInfo`](../wiki/entities.ShortChatInfo) ; `message`: [`NewVkMessage`](../wiki/entities.NewVkMessage) ; `sender`: [`VkUser`](../wiki/entities.VkUser)  } |
+| `new_message.chat` | [`ShortChatInfo`](../wiki/entities.ShortChatInfo) |
+| `new_message.message` | [`NewVkMessage`](../wiki/entities.NewVkMessage) |
+| `new_message.sender` | [`VkUser`](../wiki/entities.VkUser) |
+| `profile_loaded` | { `phone`: `string`  } |
+| `profile_loaded.phone` | `string` |
+
+#### Defined in
+
+[src/entities/WebhookData.ts:6](https://github.com/digitalchat-ru/digitalchat-vk-collector/blob/ec08dc3/src/entities/WebhookData.ts#L6)
