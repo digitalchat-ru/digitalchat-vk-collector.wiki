@@ -1,0 +1,30 @@
+# Interface: AccountProfileInfo
+
+[entities/AccountProfileInfo](../wiki/entities.AccountProfileInfo).AccountProfileInfo
+
+## Table of contents
+
+### Properties
+
+- [id](../wiki/entities.AccountProfileInfo.AccountProfileInfo#id)
+- [phone](../wiki/entities.AccountProfileInfo.AccountProfileInfo#phone)
+
+## Properties
+
+### id
+
+• **id**: `number`
+
+#### Defined in
+
+[src/entities/AccountProfileInfo.ts:2](https://github.com/digitalchat-ru/digitalchat-vk-collector/blob/ec08dc3/src/entities/AccountProfileInfo.ts#L2)
+
+___
+
+### phone
+
+• **phone**: `string`
+
+#### Defined in
+
+[src/entities/AccountProfileInfo.ts:3](https://github.com/digitalchat-ru/digitalchat-vk-collector/blob/ec08dc3/src/entities/AccountProfileInfo.ts#L3)
