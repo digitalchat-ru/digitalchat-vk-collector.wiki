@@ -1,0 +1,30 @@
+# Interface: NewVkMessageAttachment
+
+[entities](../wiki/entities).NewVkMessageAttachment
+
+## Table of contents
+
+### Properties
+
+- [path](../wiki/entities.NewVkMessageAttachment#path)
+- [type](../wiki/entities.NewVkMessageAttachment#type)
+
+## Properties
+
+### path
+
+• **path**: `string`
+
+#### Defined in
+
+[src/entities/NewVkMessage.ts:3](https://github.com/digitalchat-ru/digitalchat-vk-collector/blob/ace8430/src/entities/NewVkMessage.ts#L3)
+
+___
+
+### type
+
+• **type**: `string`
+
+#### Defined in
+
+[src/entities/NewVkMessage.ts:2](https://github.com/digitalchat-ru/digitalchat-vk-collector/blob/ace8430/src/entities/NewVkMessage.ts#L2)
